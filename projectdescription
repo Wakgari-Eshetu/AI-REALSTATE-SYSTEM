@@ -1,0 +1,46 @@
+Biulding AI system for RealState house price prediction
+web scraping
+    |
+    Phase one|listings with property and urls |
+        -listing id
+        -address
+        -price
+        -bedrooms
+        -bathrooms
+        -area or square feet
+        -property urls
+        -home status 
+        -garage 
+        -parking spaces
+        
+    Phase two|Detailed Data|
+        | year_built    |
+        | property_type |
+        | lot_size      |
+        | HOA_fee       |
+        | parking       |
+        | heating       |
+        | cooling       |
+        | amenities     |
+    Phase three|Textual Data|
+        | description    |
+        | neighborhood near by hospitals , restaurants , schools  |
+        | walkability score |
+        | crime rate     |
+    Phase four|Image Data|
+        | images of the property |
+        | image_urls       |
+        | image_count      |
+        | floorplan_images |
+    Phase five|Historical Data|
+        | price_history   |
+        | sale_history    |
+        | tax_history     |
+
+
+
+
+
+
+
+   
